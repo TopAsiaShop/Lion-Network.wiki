@@ -1,3 +1,2 @@
 
-***
-### Welcome to the Lion Network wiki! 
+Welcome to the _LION NETWORK_ wiki! 
